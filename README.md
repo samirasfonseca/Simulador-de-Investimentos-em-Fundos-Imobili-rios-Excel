@@ -68,8 +68,7 @@ A planilha calcula automaticamente:
 ┣ 📊 Simulador_Investimentos_Fundos_Imobiliarios.xlsx<br>
 ┗ 📁 images<br>
 ┣ 🖼️ entrada-dados.png<br>
-┣ 🖼️ resultados.png<br>
-┗ 🖼️ grafico-patrimonio.png<br>
+┗ 🖼️ resultados.png<br>
 
 ---
 
